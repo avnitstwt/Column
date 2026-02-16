@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.main {
+    display: flex;
+    width: 60vw;
+    height: 70vh;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: aqua;
+    
+    
+}
+
+.sedans {
+    background-color: #e28525;
+    flex: 1;
+    /* width: 100%; */
+}
+
+.suvs {
+    background-color: #016972;
+    flex: 1;
+    /* width: 100%; */
+}
+
+.luxury {
+    background-color: #00403f;
+    flex: 1;
+    /* width: 100%; */
+}
+
+.column {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: space-around;
+    /* background-color: black; */
+}
+
+img {
+    width: 60px;
+}
+h2{
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 2rem;
+    }
+
+ .learnmore {
+    background-color: white;
+    padding: 0.8rem 1.8rem;
+    border-radius: 25px;
+    width: fit-content;
+    /* margin-top: auto;  */
+    cursor: pointer;
+color: #e28525;
+    font-family: sans-serif;
+    transition: all 0.2s;
+}
+
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+        width: 90vw;
+        height: auto;      /* Let the container grow as long as it needs */
+        margin: 4rem 0;    /* Adds space at top/bottom for the scroll */
+    }
+
+    .column {
+        padding: 4rem 3rem; /* Extra top/bottom padding makes the mobile cards look taller */
+    }
+}
