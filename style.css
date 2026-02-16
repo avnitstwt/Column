@@ -81,6 +81,6 @@ color: #e28525;
     }
 
     .column {
-        padding: 4rem 3rem; /* Extra top/bottom padding makes the mobile cards look taller */
+        padding: 4rem 3rem; 
     }
 }
